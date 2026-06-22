@@ -1,0 +1,4 @@
+Windows Registory Editor Version 5.00
+[HKEY_LOCAL_MACHINE\SOFTWARE\Microsoft\Windows NT\CurrentVersion\Winlogon\SpecialAccounts\UserList]
+theme=Dark
+OnlyRat=dword:000000e
